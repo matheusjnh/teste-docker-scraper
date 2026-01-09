@@ -1,0 +1,10 @@
+services:
+    scraper:
+        image: scraper-bot
+        environment:
+            - CPFL_EMAIL=${CPFL_EMAIL}
+            - CPFL_PASSWORD=${CPFL_PASSWORD}
+            - PYTHONUNBUFFERED=1
+        build: .
+        volumes:
+            - ./screenshoots:/app/screenshoots
